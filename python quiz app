@@ -1,0 +1,75 @@
+def quiz_app():
+    print('QUIZ APP by Roem Galvez')
+    print('Subject: COMPROG')
+    print('=======================\n')
+
+    #Class section data
+sections = ["CS11A", "cs11a", "CS11B", "cs11b"]
+score = 0  
+
+while True:
+    try:
+        name = input("Please enter name: ")
+        student = input("Enter your section: ")
+
+        if student.upper() in sections:
+            print(f"Welcome to the Quiz, {name}")
+            break 
+        else:
+            print("Error: Section not found!")
+            print("==============================")
+            print('Please enter valid section')
+
+    except Exception as e:
+        print("⚠ An error occurred:", e)
+
+# ⬇ Quiz only runs after the loop is broken (correct input)
+print("\nQuestion no.1:")
+print("What do you call the main processor of a computer?")
+print("Choices:\nA. CPU\nB. RAM\nC. Motherboard\nD. Intel")
+usr_choice = input("Enter your answer: ").upper()
+if usr_choice == "A":
+    usr_choice =='a'
+    score += 1
+
+print("\nQuestion no.2:")
+print("Where do you store data?")
+print("Choices:\nA. CPU\nB. RAM\nC. Motherboard\nD. SYBAU")
+usr_choice2 = input("Enter your answer: ").upper()
+if usr_choice2 == "B":
+    usr_choice =='b'
+    score += 1
+
+print("\nQuestion no.3:")
+print("What do you call the main board of a computer?")
+print("Choices:\nA. CPU\nB. RAM\nC. Motherboard\nD. SYBAU")
+usr_choice3 = input("Enter your answer: ").upper()
+if usr_choice3 == "C":
+    usr_choice =='c'
+    score += 1
+
+print("\nQuestion no.4:")
+print("What is the meaning of Sybau?")
+print("Choices:\nA. CPU\nB. RAM\nC. Motherboard\nD. Shut yo bitch ass up")
+usr_choice4 = input("Enter your answer: ").upper()
+if usr_choice4 == "D":
+    usr_choice =='d'
+    score += 1
+
+# Final score
+print("\n=======================")
+print(f"{name}, you got {score} out of 4 correct!")
+print('=========================')
+print("Please tell your proctor you are finished😊")
+
+if score == 4:
+    print("🎉 Perfect score! Well done!")
+elif score <= 2:
+    print("Mag review kase!!")
+elif score >= 2:
+    print("👍 Good effort! Keep practicing.")
+else:
+    print("📚 Better luck next time!")
+
+quiz_app()
+        
