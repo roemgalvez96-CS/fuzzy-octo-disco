@@ -1,7 +1,5 @@
-def quiz_app():
-    print('QUIZ APP by Roem Galvez')
-    print('Subject: COMPROG')
-    print('=======================\n')
+def quiz_app(): #updated quiz
+    print()
 
     #Class section data
 sections = ["CS11A", "cs11a", "CS11B", "cs11b"]
@@ -16,12 +14,14 @@ while True:
             print(f"Welcome to the Quiz, {name}")
             break 
         else:
-            print("Error: Section not found!")
-            print("==============================")
-            print('Please enter valid section')
+            print("==============================\nError: Section not found!")
+            print('Please enter valid section\n==============================')
 
     except Exception as e:
-        print("⚠ An error occurred:", e)
+     print("⚠ An error occurred:", e)
+print('=======================\nQUIZ APP by Roem Galvez')
+print('Subject: COMPROG')
+print('=======================\n')
 
 # ⬇ Quiz only runs after the loop is broken (correct input)
 print("\nQuestion no.1:")
@@ -72,4 +72,3 @@ else:
     print("📚 Better luck next time!")
 
 quiz_app()
-        
