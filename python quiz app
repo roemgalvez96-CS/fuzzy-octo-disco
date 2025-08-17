@@ -1,4 +1,4 @@
-def quiz_app(): #updated quiz
+def quiz_app(): #Roem Galvez Phyton Project
     print()
 
     #Class section data
@@ -7,6 +7,9 @@ score = 0
 
 while True:
     try:
+        print('=======================\nQUIZ APP by Roem Galvez')
+        print('Subject: COMPROG')
+        print('=======================\n')
         name = input("Please enter name: ")
         student = input("Enter your section: ")
 
@@ -19,11 +22,8 @@ while True:
 
     except Exception as e:
      print("⚠ An error occurred:", e)
-print('=======================\nQUIZ APP by Roem Galvez')
-print('Subject: COMPROG')
-print('=======================\n')
 
-# ⬇ Quiz only runs after the loop is broken (correct input)
+
 print("\nQuestion no.1:")
 print("What do you call the main processor of a computer?")
 print("Choices:\nA. CPU\nB. RAM\nC. Motherboard\nD. Intel")
@@ -37,7 +37,7 @@ print("Where do you store data?")
 print("Choices:\nA. CPU\nB. RAM\nC. Motherboard\nD. SYBAU")
 usr_choice2 = input("Enter your answer: ").upper()
 if usr_choice2 == "B":
-    usr_choice =='b'
+    usr_choice2 =='b'
     score += 1
 
 print("\nQuestion no.3:")
@@ -45,30 +45,51 @@ print("What do you call the main board of a computer?")
 print("Choices:\nA. CPU\nB. RAM\nC. Motherboard\nD. SYBAU")
 usr_choice3 = input("Enter your answer: ").upper()
 if usr_choice3 == "C":
-    usr_choice =='c'
     score += 1
 
 print("\nQuestion no.4:")
 print("What is the meaning of Sybau?")
 print("Choices:\nA. CPU\nB. RAM\nC. Motherboard\nD. Shut yo bitch ass up")
 usr_choice4 = input("Enter your answer: ").upper()
-if usr_choice4 == "D":
-    usr_choice =='d'
+if usr_choice4== "D":
+    usr_choice4=='d'
     score += 1
+
+print('=========================')
+print("Test no.2\nIdentification")
+print('=========================')
+print('1) What is the meaning of the synonym of CPU?')
+usr_choice5 = input('Enter answer: ').strip().lower()
+if usr_choice5 == "central processing unit":
+    score += 2
+    
+print('2) What is the meaning of RAM')
+usr_choice6= input('Enter Answer: ').strip().lower()
+if usr_choice6 == "random access memory":
+    score += 2
+
+print('3) What is the meaning of synonym ROM?')
+usr_choice7=input('Enter Answer: ').strip().lower()
+if usr_choice7 == "read only memory":
+    score += 2
+    
+
 
 # Final score
 print("\n=======================")
-print(f"{name}, you got {score} out of 4 correct!")
+print(f"{name}, you got {score} out of 10 correct!")
 print('=========================')
 print("Please tell your proctor you are finished😊")
 
-if score == 4:
+if score == 10:
     print("🎉 Perfect score! Well done!")
-elif score <= 2:
+elif score <= 5:
     print("Mag review kase!!")
-elif score >= 2:
+elif score >= 5:
     print("👍 Good effort! Keep practicing.")
 else:
     print("📚 Better luck next time!")
 
+quiz_app()
+        
 quiz_app()
